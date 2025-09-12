@@ -1,0 +1,11 @@
+# 密码学大作业依赖包
+cryptography>=41.0.0
+pycryptodome>=3.19.0
+numpy>=1.24.0,<2.0.0
+matplotlib>=3.7.0
+requests>=2.31.0
+scapy>=2.5.0
+pycryptodomex>=3.19.0
+scipy>=1.11.0
+pytest>=7.4.0
+pytest-cov>=4.1.0
