@@ -1,0 +1,28 @@
+# Cryptosystem Security Assignment Requirements
+# No external dependencies required - uses only Python standard library
+
+# Python version requirement
+# Python >= 3.7
+
+# Standard library modules used:
+# - struct (for binary data packing/unpacking)
+# - hashlib (for reference implementations)
+# - hmac (for HMAC demonstration)
+# - time (for performance measurement)
+# - random (for random number generation)
+# - statistics (for statistical analysis)
+# - collections (for data structures)
+# - threading (for parallel processing)
+# - queue (for thread communication)
+# - unittest (for testing)
+# - os, sys (for system operations)
+# - math (for mathematical operations)
+# - typing (for type hints)
+
+# Optional: For enhanced visualization (if needed)
+# matplotlib>=3.0.0
+# numpy>=1.15.0
+
+# Note: This project is designed to work with only Python standard library
+# to ensure maximum compatibility and educational value.
+
